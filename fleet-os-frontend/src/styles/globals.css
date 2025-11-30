@@ -1,0 +1,9 @@
+    @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --brand: #e11a24; }
+body { background-color: #fff; color: #0f172a }
+.print-sheet { font-family: Inter, system-ui, -apple-system; }
+.print-sheet .title { color: var(--brand); font-weight:700 }
+.table-minimal th, .table-minimal td { border-bottom:1px solid #000; padding:8px }
